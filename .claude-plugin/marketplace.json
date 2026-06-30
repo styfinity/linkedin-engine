@@ -1,0 +1,22 @@
+{
+  "name": "styfinity",
+  "owner": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "metadata": {
+    "description": "Styfinity's free Claude Code tooling for revenue operators.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-engine",
+      "source": "./",
+      "description": "29 LinkedIn skills (content, warming, outreach) + a SessionStart brief-loader, an MCP layer, and a 17-command CLI.",
+      "version": "1.0.0",
+      "author": { "name": "Josh Stylianou", "url": "https://styfinity.com" },
+      "keywords": ["linkedin", "outreach", "content", "social-selling", "b2b", "gtm"]
+    }
+  ]
+}

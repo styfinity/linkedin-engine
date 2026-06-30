@@ -1,0 +1,25 @@
+{
+  "name": "@styfinity/linkedin-engine-cli",
+  "version": "1.0.0",
+  "description": "Run your entire LinkedIn motion inside Claude Code. 29 skills (content, warming, outreach), an MCP layer, and a 17-command CLI. Draft-first, capped at 20 sends a day. Free, by Styfinity.",
+  "bin": {
+    "li": "cli/index.js",
+    "linkedin-engine": "cli/index.js"
+  },
+  "scripts": {
+    "doctor": "node cli/index.js doctor",
+    "validate": "node scripts/validate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["linkedin", "outreach", "content", "social-selling", "claude-code", "mcp", "b2b", "gtm", "lead-generation"],
+  "author": "Josh Stylianou <joshua@styfinity.com> (https://styfinity.com)",
+  "homepage": "https://styfinity.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/styfinity/linkedin-engine.git"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}

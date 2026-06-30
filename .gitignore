@@ -1,0 +1,19 @@
+# Local engine state - holds your config (with secrets), outbox, usage, tracker, logs.
+# Never commit this. It is per-user and may contain people's data.
+.linkedin-engine/
+
+# Your filled-in brief is yours - keep it private. The example template is tracked.
+linkedin-brief.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

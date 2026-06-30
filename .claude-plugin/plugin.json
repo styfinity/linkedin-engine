@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-engine",
+  "displayName": "Styfinity LinkedIn Engine",
+  "version": "1.0.0",
+  "description": "Run your entire LinkedIn motion inside Claude Code. 29 skills across content, warming and outreach, built from 7 source playbooks, a 13-tool LinkedIn MCP layer, and a 17-command CLI. Build authority with content, warm every target before you message them, and convert warm conversations to booked calls. A SessionStart hook loads your brief into every session, so every skill writes in your voice automatically. Draft-first by design: Claude drafts, you approve, and the opt-in send layer is hard-capped at 20 actions a day to keep new accounts safe.",
+  "author": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "homepage": "https://styfinity.com",
+  "repository": "https://github.com/styfinity/linkedin-engine",
+  "license": "MIT",
+  "keywords": ["linkedin", "outreach", "content", "warming", "social-selling", "b2b", "gtm", "lead-generation", "personal-brand", "revenue"],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

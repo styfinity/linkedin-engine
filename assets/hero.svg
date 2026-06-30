@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0A1024"/>
+      <stop offset="0.55" stop-color="#0C1530"/>
+      <stop offset="1" stop-color="#0E1B3C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.34" r="0.5">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1B2A4E" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13224A"/>
+      <stop offset="1" stop-color="#0E1A3A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="440" fill="url(#navy)"/>
+  <rect width="1280" height="440" fill="url(#dots)"/>
+  <rect width="1280" height="440" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="4" fill="#06B6D4"/>
+
+  <!-- node-graph motif (the engine / warming network) -->
+  <g stroke="#2BA9C8" stroke-opacity="0.4" stroke-width="1.3">
+    <line x1="900" y1="110" x2="995" y2="82"/>
+    <line x1="995" y1="82" x2="1085" y2="140"/>
+    <line x1="1085" y1="140" x2="1175" y2="92"/>
+    <line x1="1175" y1="92" x2="1212" y2="198"/>
+    <line x1="1085" y1="140" x2="1108" y2="242"/>
+    <line x1="995" y1="82" x2="1012" y2="200"/>
+    <line x1="1012" y1="200" x2="1108" y2="242"/>
+    <line x1="1108" y1="242" x2="1212" y2="198"/>
+    <line x1="1012" y1="200" x2="922" y2="262"/>
+    <line x1="922" y1="262" x2="970" y2="358"/>
+    <line x1="1108" y1="242" x2="1045" y2="330"/>
+    <line x1="1045" y1="330" x2="1150" y2="320"/>
+    <line x1="1045" y1="330" x2="970" y2="358"/>
+    <line x1="1150" y1="320" x2="1212" y2="198"/>
+    <line x1="900" y1="110" x2="922" y2="262"/>
+  </g>
+  <g fill="#0C1530" stroke="#3FBDD8" stroke-width="1.6">
+    <circle cx="900" cy="110" r="5"/>
+    <circle cx="1175" cy="92" r="5"/>
+    <circle cx="1212" cy="198" r="5"/>
+    <circle cx="922" cy="262" r="5"/>
+    <circle cx="1150" cy="320" r="5"/>
+    <circle cx="970" cy="358" r="5"/>
+  </g>
+  <g filter="url(#soft)">
+    <circle cx="1085" cy="140" r="8" fill="#06B6D4"/>
+    <circle cx="1012" cy="200" r="7" fill="#7C3AED"/>
+    <circle cx="1045" cy="330" r="7" fill="#06B6D4"/>
+    <circle cx="995" cy="82" r="6" fill="#3FBDD8"/>
+    <circle cx="1108" cy="242" r="6" fill="#3FBDD8"/>
+  </g>
+
+  <!-- wordmark -->
+  <circle cx="74" cy="66" r="6" fill="#06B6D4"/>
+  <text x="90" y="73" fill="#E6ECFA" font-size="25" font-weight="600" letter-spacing="0.5">styfinity</text>
+
+  <!-- headline -->
+  <text x="66" y="190" fill="#FFFFFF" font-size="86" font-weight="800" letter-spacing="-1.5">The LinkedIn</text>
+  <text x="66" y="282" fill="#06B6D4" font-size="86" font-weight="800" letter-spacing="-1.5">Engine</text>
+  <rect x="70" y="300" width="118" height="5" rx="2.5" fill="#7C3AED"/>
+
+  <!-- subtitle -->
+  <text x="70" y="338" fill="#9FB1D2" font-size="26" font-weight="500">Run your entire LinkedIn motion inside Claude Code.</text>
+
+  <!-- stat chips -->
+  <g>
+    <rect x="66"  y="366" width="150" height="50" rx="25" fill="url(#chip)" stroke="#26396B" stroke-width="1"/>
+    <text x="86" y="397" font-size="26" font-weight="800" fill="#06B6D4">29<tspan font-size="14" font-weight="700" fill="#9FB1D2" letter-spacing="1" dx="8">SKILLS</tspan></text>
+
+    <rect x="230" y="366" width="176" height="50" rx="25" fill="url(#chip)" stroke="#26396B" stroke-width="1"/>
+    <text x="250" y="397" font-size="26" font-weight="800" fill="#06B6D4">7<tspan font-size="14" font-weight="700" fill="#9FB1D2" letter-spacing="1" dx="8">PLAYBOOKS</tspan></text>
+
+    <rect x="420" y="366" width="184" height="50" rx="25" fill="url(#chip)" stroke="#26396B" stroke-width="1"/>
+    <text x="440" y="397" font-size="26" font-weight="800" fill="#06B6D4">13<tspan font-size="14" font-weight="700" fill="#9FB1D2" letter-spacing="1" dx="8">MCP TOOLS</tspan></text>
+
+    <rect x="618" y="366" width="170" height="50" rx="25" fill="url(#chip)" stroke="#26396B" stroke-width="1"/>
+    <text x="638" y="397" font-size="26" font-weight="800" fill="#06B6D4">17<tspan font-size="14" font-weight="700" fill="#9FB1D2" letter-spacing="1" dx="8">CLI CMDS</tspan></text>
+  </g>
+</svg>

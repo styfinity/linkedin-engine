@@ -1,0 +1,25 @@
+{
+  "_comment": "Example MCP server config for the Styfinity LinkedIn Engine. Drop the chosen block into your Claude Code MCP settings (e.g. .mcp.json in your project, or the mcpServers section of settings.json). Pick ONE option. Both use your own LinkedIn account. Replace every placeholder. Never commit real keys.",
+
+  "mcpServers": {
+    "_optionA_community_server": {
+      "_comment": "Free, local, open-source LinkedIn MCP server. Install per its own README first. Runs against your own session.",
+      "command": "uvx",
+      "args": ["linkedin-mcp-server"],
+      "env": {
+        "LINKEDIN_COOKIE": "set-per-the-server-docs"
+      }
+    },
+
+    "_optionB_unipile_provider": {
+      "_comment": "Paid LinkedIn API provider. Most reliable for sending. Connect your account once in the provider dashboard, then set these three values (prefer real env vars over hardcoding).",
+      "command": "npx",
+      "args": ["-y", "@styfinity/linkedin-engine-cli", "mcp"],
+      "env": {
+        "UNIPILE_DSN": "https://apiXXXX.unipile.com:XXXXX",
+        "UNIPILE_API_KEY": "your-api-key",
+        "UNIPILE_ACCOUNT_ID": "your-connected-account-id"
+      }
+    }
+  }
+}
